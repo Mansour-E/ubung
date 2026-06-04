@@ -1,0 +1,4 @@
+de\medipolis\integration\service\DosageCalculationServiceTest$PriorityTests.class
+de\medipolis\integration\service\DosageCalculationServiceTest$WeightBasedDoseTests.class
+de\medipolis\integration\service\DosageCalculationServiceTest.class
+de\medipolis\integration\integration\MedicationOrderIntegrationTest.class

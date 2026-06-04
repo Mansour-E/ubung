@@ -1,0 +1,57 @@
+spring:
+  application:
+    name: medipolis-integration-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/medipolis_integration
+    username: medipolis
+
+    # ❌ BUG #1: Passwort im Klartext in der Config — das darf NIEMALS so sein!
+    # WARUM: Wenn jemand Zugriff auf das Git-Repository bekommt, sieht er sofort
+    #        das Datenbankpasswort. Im Gesundheitswesen ist das ein kritischer Verstoss.
+    #
+    # ✅ SOLUTION: Passwort als Umgebungsvariable auslagern:
+    #   password: ${DB_PASSWORD}
+    #   Dann in TeamCity/Docker das echte Passwort als masked parameter setzen.
+    #   Oder: HashiCorp Vault anbinden und das Passwort zur Laufzeit abholen.
+    #   NIEMALS ein echtes Passwort in einer .yml oder .properties Datei committen!
+    password: ${DB_PASSWORD}
+
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+server:
+  port: 8080
+
+logging:
+  level:
+    de.medipolis: DEBUG
+    org.springframework: INFO
+
+partner:
+  hospital:
+    fhir-base-url: http://krankenhaus-jena.local/fhir
+    timeout-ms: 5000
+
+pharmacy:
+  queue:
+    name: pharmacy.production.orders
+    dead-letter: pharmacy.production.orders.dlq
+    retry-max: 3

@@ -1,0 +1,17 @@
+-------------------------------------------------------------------------------
+Test set: de.medipolis.integration.service.DosageCalculationServiceTest$PriorityTests
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.080 s <<< FAILURE! -- in de.medipolis.integration.service.DosageCalculationServiceTest$PriorityTests
+de.medipolis.integration.service.DosageCalculationServiceTest$PriorityTests.shouldReturnUrgentForExactThreshold -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+[Bei genau 500mg muss die Prioritaet URGENT sein (>= 500)] 
+expected: "URGENT"
+ but was: "NORMAL"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at de.medipolis.integration.service.DosageCalculationServiceTest$PriorityTests.shouldReturnUrgentForExactThreshold(DosageCalculationServiceTest.java:106)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

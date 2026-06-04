@@ -1,0 +1,17 @@
+de\medipolis\integration\model\Dtos.class
+de\medipolis\integration\MedipolisIntegrationApplication.class
+de\medipolis\integration\model\Dtos$PharmacyProductionOrderDto.class
+de\medipolis\integration\model\PatientOrder.class
+de\medipolis\integration\model\PatientOrder$OrderStatus.class
+de\medipolis\integration\service\DosageCalculationService.class
+de\medipolis\integration\config\RabbitMqConfig.class
+de\medipolis\integration\model\Dtos$FhirMedicationRequestDto.class
+de\medipolis\integration\repository\PatientOrderRepository.class
+de\medipolis\integration\service\MedicationOrderService.class
+de\medipolis\integration\controller\GlobalExceptionHandler.class
+de\medipolis\integration\exception\PharmacyUnavailableException.class
+de\medipolis\integration\exception\FhirValidationException.class
+de\medipolis\integration\model\PatientOrder$PatientOrderBuilder.class
+de\medipolis\integration\model\Dtos$ErrorResponseDto.class
+de\medipolis\integration\controller\MedicationOrderController.class
+de\medipolis\integration\model\Dtos$OrderAcknowledgementDto.class

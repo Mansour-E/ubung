@@ -1,0 +1,21 @@
+-------------------------------------------------------------------------------
+Test set: de.medipolis.integration.service.DosageCalculationServiceTest$WeightBasedDoseTests
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.015 s <<< FAILURE! -- in de.medipolis.integration.service.DosageCalculationServiceTest$WeightBasedDoseTests
+de.medipolis.integration.service.DosageCalculationServiceTest$WeightBasedDoseTests.shouldThrowWhenWeightIsZero -- Time elapsed: 0.007 s <<< FAILURE!
+java.lang.AssertionError: 
+
+Expecting actual throwable to be an instance of:
+  java.lang.IllegalArgumentException
+but was:
+  java.lang.ArithmeticException: / by zero
+	at java.base/java.math.BigDecimal.divideAndRound(BigDecimal.java:4955)
+	at java.base/java.math.BigDecimal.divide(BigDecimal.java:6028)
+	at java.base/java.math.BigDecimal.divide(BigDecimal.java:1653)
+	...(87 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+	at de.medipolis.integration.service.DosageCalculationServiceTest$WeightBasedDoseTests.shouldThrowWhenWeightIsZero(DosageCalculationServiceTest.java:66)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
